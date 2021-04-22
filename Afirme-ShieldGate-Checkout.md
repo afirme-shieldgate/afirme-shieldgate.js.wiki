@@ -155,11 +155,7 @@ En caso de error, esta será la respuesta.
 | order_vat                      | sí | Importe del impuesto sobre las ventas, incluido en el costo del producto. Formato: decimal con dos dígitos de fracción.                                          |
 | order_reference                | sí | Referencia de pedido de comerciante. Identificarás esta compra utilizando esta referencia.                                                                       |
 | order_installments_type        | no | 0 para permitir cuotas, -1 para no permitir cuotas, 2 para meses con intereses, 3 para meses sin intereses y 9 para meses sin intereses con meses de gracia.
-11:48
--1 igual para no permitir cuotas
-|
 | conf_exclusive_types           | no | Tipos de tarjeta permitidos para esta operación. Opciones: https://developers.shieldgate.mx/api/#metodos-de-pago-tarjetas-marcas-de-tarjetas                  
-|
 | conf_invalid_card_type_message | no | Define un mensaje personalizado para mostrar para los tipos de tarjeta no válidos.                                                                               |
 
 
